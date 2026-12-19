@@ -9,31 +9,31 @@ export interface ProjectType {
 
 export const projectData: ProjectType[] = [
   {
-    title: "VisionSense AI",
+    title: "FastLab",
     description:
-      "A real-time computer vision platform for object detection and image analysis, enhancing retail inventory and security systems.",
+      "Industrial C#/.NET applications, data intelligence tools, and enterprise user interfaces for medical and electromechanical systems.",
     image: "/img/project1.jpg",
-    category: "vision",
-    tags: ["TensorFlow", "PyTorch", "AWS", "Python"],
+    category: "Healthcare",
+    tags: ["C#", ".NET", "Azure", "Copilot"],
     links: [
       { label: "Demo", href: "#", icon: "fa6-solid:link" },
       { label: "Code", href: "#", icon: "fa6-brands:github" },
     ],
   },
   {
-    title: "PredictaFlow",
+    title: "AMM",
     description:
-      "A predictive analytics engine for supply chain optimization, forecasting demand with high accuracy for logistics firms.",
+      "Enterprise and IoT projects at ISTA, combining .NET development, system architecture, cross-team coordination, and international rollout.",
     image: "/img/project2.jpg",
-    category: "ml",
-    tags: ["Scikit-learn", "AWS SageMaker", "Kubernetes"],
+    category: "Energy",
+    tags: ["C#", ".NET", "Docker", "Kubernetes", "Azure", "Claude AI", "GitHub Copilot", "OpenAI Codex"],
     links: [
       { label: "Demo", href: "#", icon: "fa6-solid:link" },
       { label: "Code", href: "#", icon: "fa6-brands:github" },
     ],
   },
   {
-    title: "IntelliChat",
+    title: "Error manager",
     description:
       "An advanced NLP-powered chatbot for customer service, capable of handling complex queries with human-like understanding.",
     image: "/img/project3.jpg",
